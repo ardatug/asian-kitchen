@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f1f5f8;
+    color: #333;
+}
+
+/* BAŞLIK */
+.title {
+    text-align: center;
+    margin: 40px 0 30px;
+}
+
+.title h2 {
+    font-size: 36px;
+    color: #222;
+}
+
+.underline {
+    width: 80px;
+    height: 4px;
+    background: #c8102e;
+    margin: 8px auto 0;
+    border-radius: 2px;
+}
+
+/* BUTONLAR */
+.btn-container {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 8px 20px;
+    background: transparent;
+    border: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    color: #c8102e;
+    letter-spacing: 1px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: #c8102e;
+    color: white;
+}
+
+/* MENÜ ALANI */
+.section-center {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+@media (max-width: 768px) {
+    .section-center {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* MENÜ KARTI */
+.menu-item {
+    display: flex;
+    gap: 16px;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+    border-left: 4px solid #c8102e;
+}
+
+.menu-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.menu-item img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+}
+
+.item-info {
+    padding: 14px 14px 14px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1;
+}
+
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.item-header h4 {
+    font-size: 16px;
+    color: #222;
+    font-weight: 600;
+}
+
+.item-header .price {
+    color: #c8102e;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.item-text {
+    font-size: 12px;
+    color: #888;
+    line-height: 1.5;
+}
